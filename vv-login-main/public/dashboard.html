@@ -1,0 +1,21 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VV Login - Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1>Dashboard</h1>
+    <p class="welcome">Hello, <strong id="userName"></strong> 👋</p>
+    <p>You are logged in as <span id="userEmail"></span></p>
+    <p>Dept: <strong id="userDept"></strong></p>
+    <button id="logoutBtn" class="btn">Logout</button>
+  </div>
+
+  <!-- The server builds this from client/dashboard.ts -->
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

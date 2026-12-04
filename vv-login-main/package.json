@@ -1,0 +1,14 @@
+{
+  "name": "vv-login",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:backend": "cd backend && bun run dev",
+    "dev:frontend": "cd frontend && bun run dev",
+    "typecheck": "cd backend && bun run typecheck && cd ../frontend && bun run typecheck",
+    "test": "cd backend && bun test",
+    "build": "cd frontend && bun run build"
+  },
+  "license": "MIT"
+}
