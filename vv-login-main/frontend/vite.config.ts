@@ -12,7 +12,7 @@ export default defineConfig(({ mode }) => {
     server: {
       proxy: {
         "/api": {
-          target: env.API_PROXY_TARGET || "http://localhost:3000",
+          target: env.API_PROXY_TARGET || "http://rajani.duckdns.org:3000",
           changeOrigin: true,
         },
       },

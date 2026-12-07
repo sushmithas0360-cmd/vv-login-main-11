@@ -25,7 +25,7 @@ try {
   await mongoose.connect(mongoUri);
   console.log("Connected to MongoDB");
   app.listen(PORT, () => {
-    console.log(`VV Login API is running at http://localhost:${PORT}`);
+    console.log(`VV Login API is running at http://rajani.duckdns.org:${PORT}`);
   });
 } catch (err) {
   const message = err instanceof Error ? err.message : String(err);
